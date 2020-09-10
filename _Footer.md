@@ -1,0 +1,1 @@
+file:///C:/Users/rickm/Pictures/Screenshots/Captura%20de%20Tela%20(25).png
